@@ -119,4 +119,4 @@ HBO-ICT Student | Saxion University of Applied Sciences
 
 Aspiring IT Support Engineer
 
-[LinkedIn](https://pl.linkedin.com/in/dmitry-laryn-7ab5271ab)
+[LinkedIn](https://www.linkedin.com/in/dmitry-laryn-7ab5271ab/)
